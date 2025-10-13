@@ -1,0 +1,18 @@
+import java.util.*;
+
+class Double {
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+        String num = sc.nextLine();
+        // TypeCast to int double it and print
+        
+        int result=0;int i=0;
+        while(i<num.length()){
+            result+=num.charAt(i)-'0';
+            if(++i<num.length()){
+                result*=10;
+            }
+        }
+        System.out.println(result*2);
+    }
+}
